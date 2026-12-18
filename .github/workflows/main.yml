@@ -19,7 +19,7 @@ jobs:
         uses: soulteary/github-readme-stats-action@v1.0.0
         with:
           card: stats
-          options: 'username=weirdboot&show_icons=true&theme=github_dark&hide_border=true'
+          options: 'username=krllx9&show_icons=true&theme=github_dark&hide_border=true'
           path: 'stats.svg'
           token: ${{ secrets.PAT_TOKEN }}
 
@@ -27,7 +27,7 @@ jobs:
         uses: soulteary/github-readme-stats-action@v1.0.0
         with:
           card: top-langs
-          options: 'username=weirdboot&layout=compact&langs_count=6&card_width=350&theme=github_dark&hide_border=true'
+          options: 'username=krllx9&layout=compact&langs_count=6&card_width=350&theme=github_dark&hide_border=true'
           path: 'top-langs.svg'
           token: ${{ secrets.PAT_TOKEN }}
 
