@@ -1,8 +1,8 @@
 
       <svg
         width="350"
-        height="140"
-        viewBox="0 0 350 140"
+        height="115"
+        viewBox="0 0 350 115"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -160,7 +160,7 @@
           data-testid="lang-progress"
           x="0.00"
           y="0"
-          width="215.91"
+          width="219.94"
           height="8"
           fill="#7e7eff"
         />
@@ -168,21 +168,11 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="215.91"
+          x="219.94"
           y="0"
-          width="81.53"
+          width="80.06"
           height="8"
           fill="#00ADD8"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="297.44"
-          y="0"
-          width="12.56"
-          height="8"
-          fill="#e34c26"
         />
       
     
@@ -190,12 +180,12 @@
     <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#7e7eff" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">Nix 71.97%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">Nix 73.31%</text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#00ADD8" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">Go 27.18%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">Go 26.69%</text>
     </g>
   </g></g>
   </g>
