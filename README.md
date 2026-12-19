@@ -35,4 +35,4 @@ I'm into physics, math, and algorithms — the kind of problems that make you th
 </div>
 
 ## Get in touch
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discordapp.com/users/1568296984488706258) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@krllx9) [![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?logo=Telegram&logoColor=white)](https://t.me/krllx9) [![Chess.com](https://img.shields.io/badge/Chess.com-%2381B64C.svg?logo=chessdotcom&logoColor=white)](https://www.chess.com/member/weirdb00t)
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discordapp.com/users/1568296984488706258) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@krllx9) [![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?logo=Telegram&logoColor=white)](https://t.me/krllx9) [![Chess.com](https://img.shields.io/badge/Chess.com-%2381B64C.svg?logo=chessdotcom&logoColor=white)](https://www.chess.com/member/krllx9)
