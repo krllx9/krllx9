@@ -160,7 +160,7 @@
           data-testid="lang-progress"
           x="0.00"
           y="0"
-          width="219.94"
+          width="222.03"
           height="8"
           fill="#7e7eff"
         />
@@ -168,9 +168,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="219.94"
+          x="222.03"
           y="0"
-          width="80.06"
+          width="77.97"
           height="8"
           fill="#00ADD8"
         />
@@ -180,12 +180,12 @@
     <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#7e7eff" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">Nix 73.31%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">Nix 74.01%</text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#00ADD8" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">Go 26.69%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">Go 25.99%</text>
     </g>
   </g></g>
   </g>
