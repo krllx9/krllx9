@@ -1,5 +1,6 @@
 # Kirill Larionov
-[![WebSite](https://img.shields.io/badge/MY_WEBSITE-0B0B0B?style=for-the-badge&logo=github&logoColor=white)](https://krllx9.github.io)
+[![WebSite](https://img.shields.io/badge/MY_WEBSITE-0B0B0B?style=for-the-badge&logo=github&logoColor=white)](https://krllx9.github.io) 
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kirill.a.larionov@gmail.com?subject=Hello)
 
 **Backend & Systems Programming Enthusiast**
 <p align="left">
