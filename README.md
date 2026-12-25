@@ -1,38 +1,67 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/krllx9-181717?style=for-the-badge&logo=github&logoColor=white" alt="krllx9" />
-  <img src="https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white" alt="NixOS" />
+# Kirill Larionov
+
+**Backend & Systems Programming Enthusiast**
+<p align="left">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Rust-D34516?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=black" alt="Zig" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-## Hi, I'm Kirill (krllx9)
-Backend and systems programming enthusiast. I write Go for practical tools and APIs, and I'm currently going deeper into Rust for performance-critical work.
 
-I aim to optimize everything that can be optimized. I love free and lightweight software.
+## About Me
 
-## About me
-I'm into physics, math, and algorithms — the kind of problems that make you think. I spend most of my time in Linux, building small things that make my workflow faster.
+I'm a student and software developer interested in systems programming, backend engineering, and computer science.
 
-## Featured Project
-**[fm_tools](https://github.com/krllx9/fm_tools)** — a command-line file manager written in Go. Supports `cp`, `cd`, `rm`, `ls`, `grep`, `mv`, and more. Built with an eye for clean CLI UX and cross-platform releases.
+I enjoy understanding how software works under the hood, exploring system architecture, and building efficient, reliable, and lightweight solutions.
 
-## What I'm working on
-- Building CLI tools (like `fm_tools`)
-- Learning Rust through small systems projects
+Most of my interests revolve around low-level computing, algorithms, infrastructure, and the engineering principles behind well-designed software.
 
-## Tech I use
-- **Go** — CRUD APIs, CLI tools
-- **Rust** — currently learning, small exercises
-- **C** — computer understanding
-- **Linux** — daily environment
+## Engineering Philosophy
+
+I strongly value simplicity in software design.
+
+I follow the **KISS principle** (Keep It Simple, Stupid!) and the **UNIX philosophy**: small, focused programs should do one thing and do it well.
+
+I believe good software should solve problems without introducing unnecessary complexity. I prefer simple, composable, and well-defined components over excessive abstractions and monolithic solutions.
+
+For me, good engineering is about finding the simplest solution that works well.
+
+## Interests
+
+- Systems Programming
+- Backend Engineering
+- Computer Architecture
+- Algorithms & Computer Science
+- Infrastructure
+- Electronics & Embedded Systems
+
+## Technologies
+
+| Technology | Focus |
+|:---|:---|
+| **Go** | CLI tools, backend development, APIs |
+| **Rust** | Systems programming, memory safety |
+| **Zig** | Low-level programming, simplicity |
+| **C** | Computer architecture and fundamentals |
+| **Linux / NixOS** | Daily development environment |
+
+Currently focusing on Rust, Zig, and low-level computing.
 
 ## GitHub Stats
+
 <div align="center">
-  <img src="./stats.svg" height="170" />
-  <img src="./top-langs.svg" height="170" />
+  <img src="./stats.svg" height="170" alt="GitHub statistics" />
+  <img src="./top-langs.svg" height="170" alt="Most used languages" />
 </div>
 
-## Get in touch
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discordapp.com/users/1568296984488706258) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@krllx9) [![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?logo=Telegram&logoColor=white)](https://t.me/krllx9) [![Chess.com](https://img.shields.io/badge/Chess.com-%2381B64C.svg?logo=chessdotcom&logoColor=white)](https://www.chess.com/member/krllx9)
+
+## Get in Touch
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/1568296984488706258)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@krllx9)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/krllx9)
+
+
+<sub>Building, learning, and exploring how things work.</sub>
