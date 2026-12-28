@@ -6,7 +6,6 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Rust-D34516?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=black" alt="Zig" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
@@ -45,11 +44,10 @@ For me, good engineering is about finding the simplest solution that works well.
 |:---|:---|
 | **Go** | CLI tools, backend development, APIs |
 | **Rust** | Systems programming, memory safety |
-| **Zig** | Low-level programming, simplicity |
 | **C** | Computer architecture and fundamentals |
 | **Linux / NixOS** | Daily development environment |
 
-Currently focusing on Rust, Zig, and low-level computing.
+Currently focusing on Rust and low-level computing.
 
 ## GitHub Stats
 
